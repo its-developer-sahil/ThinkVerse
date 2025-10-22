@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThinkVerse | Enrollment Form</title>
+  <link rel="stylesheet" href="Enrollment form.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <h1>ThinkVerse Enrollment</h1>
+  </header>
+
+  <div class="form-container">
+    <form class="enroll-form">
+      <h2>Enrollment Form</h2>
+
+      <div class="form-grid">
+        <div class="form-group full">
+          <label>Name</label>
+          <div class="two-inputs">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label>Father's Name</label>
+          <input type="text" placeholder="Father's Name" required>
+        </div>
+
+        <div class="form-group full">
+          <label>Mobile No.</label>
+          <div class="two-inputs">
+            <input type="text" value="+91"  size="1">
+            <input type="tel" placeholder="Enter Mobile Number" required>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label>Email</label>
+          <input type="email" placeholder="Enter Email" required>
+        </div>
+
+        <div class="form-group half">
+          <label>Password</label>
+          <input type="password" placeholder="Enter Password" required>
+        </div>
+
+        <div class="form-group half">
+          <label>Date of Birth</label>
+          <input type="date" required>
+        </div>
+
+        <div class="form-group full">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" required> Male</label>
+            <label><input type="radio" name="gender" required> Female</label>
+          </div>
+        </div>
+
+        <div class="form-group half">
+          <label>Course</label>
+          <select required>
+            <option value="">-- Select Course --</option>
+            <option>Web Development</option>
+            <option>Cybersecurity</option>
+            <option>AI & ML</option>
+            <option>Data Science</option>
+            <option>Cloud Computing</option>
+          </select>
+        </div>
+
+        <div class="form-group half">
+          <label>City</label>
+          <input type="text" placeholder="Enter City" required>
+        </div>
+
+        <div class="form-group full">
+          <label>Address</label>
+          <textarea rows="3" placeholder="Enter Full Address" required></textarea>
+        </div>
+
+        <div class="form-group full">
+          <button type="submit" class="btn">Enroll</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

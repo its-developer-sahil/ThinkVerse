@@ -1,0 +1,119 @@
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #010824, #001f4d, #00356b);
+  color: #e0f0ff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 10, 40, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00d9ff;
+  text-shadow: 0 0 10px #00d9ff;
+}
+
+.navbar nav a {
+  color: #cde9ff;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #00d9ff;
+  text-shadow: 0 0 5px #00d9ff;
+}
+
+/* Section */
+.details-section {
+  padding: 80px 15%;
+  text-align: center;
+}
+
+.details-section h1 {
+  font-size: 2.8rem;
+  color: #00d9ff;
+  text-shadow: 0 0 15px #00d9ff;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #b3d8ff;
+  font-size: 1.1rem;
+  margin-bottom: 60px;
+}
+
+/* Content Styling */
+.content {
+  background: rgba(0, 30, 80, 0.6);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.15);
+  text-align: left;
+}
+
+.content h2 {
+  color: #00d9ff;
+  margin-top: 40px;
+  text-shadow: 0 0 10px #00d9ff;
+}
+
+.content p {
+  color: #dce9ff;
+  line-height: 1.7;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  color: #d4e7ff;
+  margin: 12px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+ul li::before {
+  content: "•";
+  color: #00d9ff;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+strong {
+  color: #73f5ff;
+}
+
+/* Footer */
+.credits {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 0.95rem;
+  color: #a8dfff;
+  border-top: 1px solid rgba(0, 255, 255, 0.2);
+  padding-top: 20px;
+}
+
+.credits strong {
+  color: #00d9ff;
+  text-shadow: 0 0 5px #00d9ff;
+}
